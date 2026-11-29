@@ -8,9 +8,10 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
-  <img src="images/foto-oscar.jpg" alt="Óscar Soler" width="150" height="150">
-  <header>
-    <h1>Óscar Soler</h1>
+  <header class="site-header" id="inicio">
+    <a class="identity" href="#inicio" aria-label="Óscar Soler, inicio">
+      <img src="images/foto-oscar.jpg" alt="" width="56" height="56">
+    </a>
     <nav aria-label="Menú de navegación principal">
       <ul>
         <li><a href="#sobre-mi">Sobre mí</a></li>
@@ -20,22 +21,43 @@
     </nav>
   </header>
   <main id="main-content">
-    <h2 id="sobre-mi">Sobre mí</h2>
-    <p>Me apasiona crear experiencias digitales inclusivas y accesibles para todos los usuarios. He trabajado en diversos proyectos, desde startups hasta grandes corporaciones, ayudando a mejorar la usabilidad y accesibilidad de sus productos.</p>
-    <h2 id="proyectos">Proyectos</h2>
-    <ul>
-      <h3>CatSalut</h3>
-      <p>Documentación y componentes para garantizar la accesibilidad en la plataforma.</p>
-    <h3>Fundación ONCE</h3>
-    <p>Diseño de un sistema de diseño accesible para la Fundación ONCE.</p>
-    <h3>Banco Sabadell</h3>
-    <p>Diseño de un sistema de diseño accesible para el Banco Sabadell.</p>
-  </ul>
-  <h2 id="contacto">Contacto</h2>
-  <ul>
-    <li><a href="https://www.linkedin.com/in/oscarsoler/" target="_blank">LinkedIn</a></li>
-    <li><a href="https://twitter.com/oscarsoler" target="_blank">Twitter</a></li>
-    <li><a href="https://www.instagram.com/oscarsoler/" target="_blank">Instagram</a></li>
-  </ul>
+    <section class="hero" id="sobre-mi" aria-labelledby="page-title">
+      <p class="eyebrow">Diseñador de productos · Accesibilidad</p>
+      <h1 id="page-title">Óscar Soler</h1>
+      <p class="intro">Me apasiona crear experiencias digitales inclusivas y accesibles para todos los usuarios. He trabajado en diversos proyectos, desde startups hasta grandes corporaciones, ayudando a mejorar la usabilidad y accesibilidad de sus productos.</p>
+    </section>
+
+    <section class="section" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Proyectos</h2>
+        <span>03</span>
+      </div>
+      <div class="project-list">
+        <article class="project">
+          <h3>CatSalut</h3>
+          <p>Documentación y componentes para garantizar la accesibilidad en la plataforma.</p>
+        </article>
+        <article class="project">
+          <h3>Fundación ONCE</h3>
+          <p>Diseño de un sistema de diseño accesible para la Fundación ONCE.</p>
+        </article>
+        <article class="project">
+          <h3>Banco Sabadell</h3>
+          <p>Diseño de un sistema de diseño accesible para el Banco Sabadell.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <h2 id="contact-title">Contacto</h2>
+      </div>
+      <ul class="social-links">
+        <li><a href="https://www.linkedin.com/in/oscarsoler/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://twitter.com/oscarsoler" target="_blank" rel="noopener noreferrer">Twitter <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.instagram.com/oscarsoler/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>
