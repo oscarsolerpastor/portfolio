@@ -11,6 +11,7 @@
   --text: #f3f1ec;
   --muted: #a4a19a;
   --line: #393834;
+  --control: #77736a;
   --accent: #e4ad7b;
 }
 
@@ -197,7 +198,7 @@ h1 {
   align-items: center;
   gap: 10px;
   padding: 12px 16px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--control);
   border-radius: 999px;
 }
 
@@ -212,7 +213,7 @@ h1 {
   align-items: center;
   justify-content: center;
   padding: 0;
-  border: 1px solid var(--line);
+  border: 1px solid var(--control);
   border-radius: 50%;
   background: none;
   color: var(--muted);
