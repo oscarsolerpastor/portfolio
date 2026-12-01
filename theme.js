@@ -5,7 +5,6 @@
   function sincronizar() {
     var claro = document.documentElement.getAttribute("data-theme") === "light";
     boton.setAttribute("aria-pressed", String(claro));
-    boton.setAttribute("aria-label", claro ? "Activar modo oscuro" : "Activar modo claro");
   }
 
   boton.addEventListener("click", function () {
