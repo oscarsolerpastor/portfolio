@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Óscar Soler · Diseñador de Productos</title>
+  <meta name="description" content="Portfolio de Óscar Soler, diseñador de productos especializado en accesibilidad.">
+  <link rel="alternate" hreflang="es" href="index.html">
+  <link rel="alternate" hreflang="en" href="en/index.html">
   <script>
     (function () {
       var guardado = localStorage.getItem("tema");
@@ -25,6 +28,12 @@
         <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Idioma">
+            <a href="index.html" lang="es" hreflang="es" aria-current="true">ES<span class="visually-hidden"> Español</span></a>
+            <a href="en/index.html" lang="en" hreflang="en">EN<span class="visually-hidden"> English</span></a>
+          </div>
+        </li>
         <li>
           <button type="button" class="theme-toggle" aria-label="Modo claro" aria-pressed="false">
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
